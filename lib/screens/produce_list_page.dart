@@ -1589,6 +1589,7 @@ class ProduceListPageState extends State<ProduceListPage> with TickerProviderSta
         titleTextStyle: const TextStyle(
           fontFamily: 'BebasNeue',
           fontSize: 40,
+          color: Colors.white,
         ),
         actions: [
           IconButton(
