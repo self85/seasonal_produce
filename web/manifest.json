@@ -1,13 +1,16 @@
 {
-    "name": "seasonal_produce",
-    "short_name": "seasonal_produce",
-    "start_url": ".",
+    "name": "Seasonal Produce",
+    "short_name": "Seasonal",
+    "start_url": "/",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#ffffff",
+    "theme_color": "#4CAF50",
+    "description": "Discover which fruits and vegetables are in season in your region. Features multilingual support and region-specific seasonal produce information.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
+    "scope": "/",
+    "categories": ["food", "lifestyle", "utilities"],
+    "lang": "en",
     "icons": [
         {
             "src": "icons/Icon-192.png",
@@ -30,6 +33,20 @@
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Browse Produce",
+            "short_name": "Browse",
+            "description": "Browse seasonal produce",
+            "url": "/",
+            "icons": [
+                {
+                    "src": "icons/Icon-192.png",
+                    "sizes": "192x192"
+                }
+            ]
         }
     ]
 }
